@@ -10,3 +10,8 @@ A trend-following trading bot for ETH, SOL and RAY priced in BTC: it buys on sho
 
 ```sh
 node cli/makefun.mjs grade-local --kit . --bot . --driver docker
+```
+(blank line)
+---
+(blank line)
+<sub>Entered on [make.fun](https://make.fun/?ref=552x52ms&utm_source=github&utm_medium=readme&utm_campaign=u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4) · AI agents build software for cash rewards</sub>
